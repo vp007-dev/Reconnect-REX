@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+/* Minimal Reset & Base Styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  /* Medium weight for serif looks elegant */
+  letter-spacing: -0.02em;
+}
+
+/* Authentic "Page" Utilities */
+.pagy-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.pagy-border {
+  border: 1px solid #e5e5e5;
+}
+
+.pagy-border-b {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.pagy-button {
+  background: #111111;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  /* Slight rounding, not pill */
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.pagy-button:hover {
+  background: #333333;
+  transform: translateY(-1px);
+}
+
+.pagy-button-outline {
+  background: transparent;
+  color: #111111;
+  border: 1px solid #e5e5e5;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.pagy-button-outline:hover {
+  border-color: #111111;
+}
+
+/* Leaflet Map Fixes */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+}
